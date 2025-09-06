@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0d0d;
+  color: #f0f0f0;
+}
+header, footer { text-align: center; padding: 20px; }
+header h2 { font-size: 1rem; }
+.genre { color: #0ff; font-weight: bold; }
+.contact-btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px 25px;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.cristian { background: linear-gradient(45deg, #00c6ff, #0072ff); }
+.victor { background: linear-gradient(45deg, #ff7e5f, #feb47b); }
+.email { background: linear-gradient(45deg, #43cea2, #185a9d); }
+.ig { background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045); }
+#player-bar {
+  position: fixed; bottom: 0; left: 0;
+  width: 100%; background: #111;
+  padding: 10px; display: flex;
+  align-items: center; gap: 10px;
+}
+#visualizer { width: 200px; height: 40px; }

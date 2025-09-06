@@ -1,0 +1,11 @@
+{
+  "name": "advanceddjs-site",
+  "version": "1.0.0",
+  "description": "Sitio web oficial de AdvancedDJs",
+  "scripts": {
+    "start": "http-server -p 8000"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

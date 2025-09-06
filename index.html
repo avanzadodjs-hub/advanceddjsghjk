@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdvancedDJs</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <header>
+    <h1>AdvancedDJs</h1>
+    <p>"Donde la música y el estilo se encuentran"</p>
+    <h2>Cristian Páez – DJ <span class="genre">Progressive House • Melodic House • Techno</span></h2>
+    <h2>Víctor Fernández – DJ <span class="genre">Indie Dance • Trance • House</span></h2>
+  </header>
+
+  <main>
+    <section id="presentacion">
+      <h2>🎧 Presentación</h2>
+      <p>Soy un DJ apasionado por crear experiencias únicas donde la música y el estilo se encuentran.
+      Mi especialidad son los géneros Electro, Dance y Pop.</p>
+      <p>Además, contamos con iluminación profesional y sonido Yamaha de alta calidad.</p>
+      <p>También realizamos eventos con música popular y ritmos latinos.</p>
+    </section>
+
+    <section id="servicios">
+      <h2>💡 Servicios</h2>
+      <ul>
+        <li>🎧 DJ Sets personalizados</li>
+        <li>🔊 Sonido premium Yamaha</li>
+        <li>💡 Iluminación inteligente</li>
+        <li>🎉 Eventos electrónicos, populares y latinos</li>
+      </ul>
+    </section>
+
+    <section id="multimedia">
+      <h2>📸 Multimedia</h2>
+      <iframe width="100%" height="166" scrolling="no" frameborder="no"
+        src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/ahmad-maymon/alan-walker-mashup-naresh&color=%23ff5500">
+      </iframe>
+    </section>
+
+    <section id="contacto">
+      <h2>📱 Contacto</h2>
+      <a class="contact-btn cristian" href="https://wa.me/543584820903">WhatsApp Cristian</a>
+      <a class="contact-btn victor" href="https://wa.me/543584871451">WhatsApp Víctor</a>
+      <a class="contact-btn email" href="mailto:avanzadodjs@gmail.com">Email</a>
+      <a class="contact-btn ig" href="https://instagram.com/advanceddjs">@advanceddjs</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 AdvancedDJs</p>
+  </footer>
+
+  <!-- Reproductor fijo -->
+  <div id="player-bar">
+    <span id="track-title">Track 1</span>
+    <button id="prev">⏮️</button>
+    <button id="play">▶️</button>
+    <button id="next">⏭️</button>
+    <input type="range" id="progress" value="0" min="0" max="100">
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+    <canvas id="visualizer"></canvas>
+  </div>
+</body>
+</html>
